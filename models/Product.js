@@ -1,0 +1,3 @@
+import mongoose from 'mongoose';
+const ProductSchema=new mongoose.Schema({name:{type:String,required:true},slug:{type:String,required:true,unique:true},category:{type:String,required:true},price:{type:Number,required:true},salePrice:Number,stock:{type:Number,default:0},description:String,images:[String],isFeatured:{type:Boolean,default:false},isBestSeller:{type:Boolean,default:false}},{timestamps:true});
+export default mongoose.models.Product||mongoose.model('Product',ProductSchema);

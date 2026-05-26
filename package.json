@@ -1,0 +1,30 @@
+{
+  "name": "shoxyfy-ecommerce",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "@tailwindcss/forms": "latest",
+    "bcryptjs": "latest",
+    "cloudinary": "latest",
+    "framer-motion": "latest",
+    "jsonwebtoken": "latest",
+    "mongoose": "latest",
+    "next": "14.2.5",
+    "razorpay": "latest",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-hot-toast": "latest",
+    "dotenv": "latest"
+  },
+  "devDependencies": {
+    "autoprefixer": "latest",
+    "postcss": "latest",
+    "tailwindcss": "^3.4.17"
+  }
+}
