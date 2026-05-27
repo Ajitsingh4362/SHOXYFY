@@ -84,18 +84,12 @@ export default function Header() {
           <div className="flex items-center gap-3 md:gap-4">
 
             {user ? (
-              <Link
-                href="/profile"
-                className="hidden md:inline-flex px-4 py-2 bg-[#111111] text-white font-black rounded-full"
-              >
-                Hi, {user.name?.split(' ')[0] || 'User'}
+              <Link href="/profile" className="text-2xl">
+                👤
               </Link>
             ) : (
-              <Link
-                href="/login"
-                className="hidden md:inline-flex px-4 py-2 bg-[#D4AF37] text-[#111111] font-black rounded-full"
-              >
-                Sign In
+              <Link href="/login" className="text-2xl">
+                👤
               </Link>
             )}
 
@@ -118,8 +112,8 @@ export default function Header() {
         </div>
       </header>
       <a href={whatsappLink()} className="whatsapp-float" aria-label="WhatsApp">
-  ☘
-</a>
+        ☘
+      </a>
     </>
   );
 }
